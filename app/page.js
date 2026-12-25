@@ -264,7 +264,7 @@ export default function PortalToko() {
                       <p id={`coba-${t.slug}`} className="text-sm font-semibold text-tinta-3">Coba langsung</p>
                       <ul aria-labelledby={`coba-${t.slug}`} className="mt-2 flex flex-wrap gap-2">
                         {t.halaman.map(([path, label]) => (
-                          <li key={path}>
+                          <li key={label}>
                             <a href={`${t.url}${path}`} target="_blank" rel="noopener noreferrer" className="chip">{label}</a>
                           </li>
                         ))}
